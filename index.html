@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firstlaw - Law Firm</title>
+    <meta name="description" content="Firstlaw Law Firm">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="carrousel2.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script src="https://kit.fontawesome.com/d188054eba.js" crossorigin="anonymous"></script>
+    <script src="jquery-3.7.1.js"></script>
+    <script src="responsiveslides.js"></script>
+</head>
+<body>
+    <header class="encabezado" id="inicio">
+        <div class="contenedor_menu ancho">
+            <a href="#inicio" class="logo">
+                <img src="imagenes/logo.png" alt="Firstlaw">
+            </a>
+
+            <a href="#" id="iconomenu">
+                <i class="fa-solid fa-bars"></i>
+            </a>
+
+            <nav id="cajamenu">
+                <a href="#inicio">HOME</a>
+                <a href="#nosotros">ABOUT US</a>
+                <a href="#servicios">SERVICES</a>
+                <a href="#equipo">TEAM</a>
+                <a href="#testimonios">TESTIMONIALS</a>
+                <a href="#contacto">CONTACTS</a>
+                <div id="boton">
+                    <a href="#" class="boton_modal" id="boton_modal">APPOINTMENT <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+        <section class="diapositiva_principal" id="inicio">
+            <ul class="rslides">
+                <li>
+                    <img src="imagenes/Slide1.jpg" alt="Abogados">
+                </li>
+                <li>
+                    <img src="imagenes/Slide2.webp" alt="Saludo de mano 1">
+                </li>
+                <li>
+                    <img src="imagenes/Slide3.jpg" alt="Saludo de mano 2">
+                </li>
+                <li>
+                    <img src="imagenes/Slide4.jpg" alt="Abogado">
+                </li>
+            </ul>
+            <div class="filtro">
+                <p>LEGAL COMPANY</p>
+                <h1>WHEN EXPERIENCE<br>MATTERS MOST</h1>
+                <div class="redes">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contenedor_estadisticas">
+            <article class="estadistica">
+                <i class="fa-solid fa-ranking-star"></i>
+                <h2>158</h2>
+                <p>CASES WON</p>
+            </article>
+            <article class="estadistica">
+                <i class="fa-regular fa-face-smile-beam"></i>
+                <h2>439</h2>
+                <p>HAPPY CLIENTS</p>
+            </article>
+            <article class="estadistica">
+                <i class="fa-solid fa-gavel"></i>
+                <h2>225</h2>
+                <p>SKILLED LAWYERS</p>
+            </article>
+            <article class="estadistica">
+                <i class="fa-solid fa-calendar"></i>
+                <h2>15</h2>
+                <p>YEARS OF EXPERIENCE</p>
+            </article>
+        </section>
+
+        <section class="seccion_nosotros ancho" id="nosotros">
+            <div class="media contenedor_video">
+                <video autoplay muted loop playsinline class="wow animate__animated animate__fadeInUp">
+                    <source src="video1.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <article class="contenido_nosotros">
+                <br>
+                <p class="wow animate__animated animate__fadeInLeft">ABOUT OUR COMPANY</p>
+                <h2 class="wow animate__animated animate__fadeInLeft">ABOUT US</h2>
+                <p class="wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tenetur iusto, fuga doloribus rem sunt ex reiciendis quisquam praesentium amet totam doloremque, voluptatem odio vitae ratione adipisci illo blanditiis illum facilis.
+                <br>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum tempore ipsa natus labore ullam cupiditate odit consequuntur alias tenetur temporibus!
+                <br>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum tempore ipsa natus labore ullam cupiditate odit consequuntur alias tenetur temporibus!
+                <br>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tenetur iusto, fuga doloribus rem sunt ex reiciendis quisquam praesentium amet totam doloremque, voluptatem odio vitae ratione adipisci illo blanditiis illum facilis.</p>
+            </article>
+        </section>
+        <br><br>
+        <section class="seccion_servicios" id="servicios">
+            <section class="contenedor_servicios ancho">
+                <br><br>
+                <article class="titulo_seccion">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    <p>CASE GALLERY</p>
+                    <h2 class="letras_blancas">RELIABLE LEGAL SOLUTIONS<br>FOR EVERY CHALLENGE</h2>
+                    <br>
+                </article>
+                    <div class="galeriafotos">
+                        <a href="imagenes/Gallery1.jpg" class="enlacefoto img1" data-fancybox="gallery">
+                            <figure class="cajafoto">
+                            <img src="imagenes/Gallery1.jpg" alt="" class="fotoimagen">
+                            </figure>
+                        </a>
+
+                        <a href="imagenes/Gallery2.jpg" class="enlacefoto img2" data-fancybox="gallery">
+                            <figure class="cajafoto">
+                            <img src="imagenes/Gallery2.jpg" alt="" class="fotoimagen">
+                            </figure>
+                        </a>
+
+                        <a href="imagenes/Gallery3.jpg" class="enlacefoto img3" data-fancybox="gallery">
+                            <figure class="cajafoto">
+                            <img src="imagenes/Gallery3.jpg"alt="" class="fotoimagen">
+                            </figure>
+                        </a>
+
+                        <a href="imagenes/Gallery4.jpg" class="enlacefoto img4" data-fancybox="gallery">
+                            <figure class="cajafoto">
+                            <img src="imagenes/Gallery4.jpg" alt="" class="fotoimagen">
+                            </figure>
+                        </a>
+
+                        <a href="imagenes/Gallery5.jpg" class="enlacefoto img5" data-fancybox="gallery">
+                            <figure class="cajafoto">
+                            <img src="imagenes/Gallery5.jpg" alt="" class="fotoimagen">
+                            </figure>
+                        </a>
+
+                        <a href="imagenes/Gallery6.jpg" class="enlacefoto img6" data-fancybox="gallery">
+                            <figure class="cajafoto">
+                            <img src="imagenes/Gallery6.jpg" alt="" class="fotoimagen">
+                            </figure>
+                        </a>
+                    </div>
+                    <br>
+            </section>
+        </section>
+<br><br>
+        <section class="seccion_equipo" id="equipo">
+            <div class="titulo_seccion">
+                <p>OUR TEAM</p>
+                <h2>THE EXPERTS YOU CAN TRUST</h2>
+            </div>
+            <section id="carousel" class="ancho margen">
+                <div class="contenedor-botones">
+                    <a href="#" id="back-button" class="arrow">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </a>
+                    <a href="#" id="forward-button" class="arrow">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div id="slide-container">
+                    <article class="slide">
+                        <figure>
+                            <img class="gris" src="imagenes/Persona1.png" alt="Foto del primero trabajador">
+                        </figure>
+                        <h2>JAMES ANDERSON</h2>
+                        <br>
+                        <p>Managing & Senior Attorney</p>
+                    </article>
+                    <br>
+                    <article class="slide">
+                        <figure>
+                            <img class="gris" src="imagenes/Persona2.png" alt="Foto del segundo trabajador">
+                        </figure>
+                        <h2>ELIZABETH MORGAN</h2>
+                        <br>
+                        <p>Managing & Senior Attorney</p>
+                    </article>
+                    <br>
+                    <article class="slide">
+                        <figure>
+                            <img class="gris" src="imagenes/Persona3.png" alt="Foto del tercero trabajador">
+                        </figure>
+                        <h2>ROBERT MICHELL</h2>
+                        <br>
+                        <p>Managing & Senior Attorney</p>
+                    </article>
+                    <br>
+                    <article class="slide">
+                        <figure>
+                            <img class="gris" src="imagenes/Persona4.png" alt="Foto del cuarto trabajador">
+                        </figure>
+                        <h2>DANIEL PARKER</h2>
+                        <br>
+                        <p>Managing & Senior Attorney</p>
+                    </article>
+                    <br>
+                    <article class="slide">
+                        <figure>
+                            <img class="gris" src="imagenes/Persona5.png" alt="Foto del quinto trabajador">
+                        </figure>
+                        <h2>MICHAEL BENNET</h2>
+                        <br>
+                        <p>Managing & Senior Attorney</p>
+                    </article>
+                </div>
+                <div class="slide-indicators">
+                    <a href="#" class="slide-indicator active"></a>
+                    <a href="#" class="slide-indicator"></a>
+                    <a href="#" class="slide-indicator"></a>
+                    <a href="#" class="slide-indicator"></a>
+                    <a href="#" class="slide-indicator"></a>
+                </div>
+            </section>
+        </section>
+<br><br>
+        <section class="seccion_testimonios" id="testimonios">
+            <div class="titulo_seccion">
+                <p>FREQUENTLY</p>
+                <h2>ASKED QUESTIONS</h2>
+            </div>
+            <br><br>
+            <section class="acordeon_testimonios ancho">
+                <div class="acordeon_titulo">
+                    <h3>What Areas of Law Do You Practice?</h3>
+                    <i class="icono fa-solid fa-circle-arrow-down"></i>
+                </div>
+                <article class="acordeon_contenido">
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem, aspernatur quod! Ipsa, corporis quasi nobis nihil laudantium commodi enim earum, soluta excepturi, velit officia doloribus! Explicabo maxime est sapiente quo?</p>
+                    <br>
+                </article>
+            </section>
+            <br>
+            <section class="acordeon_testimonios ancho">
+                <div class="acordeon_titulo">
+                    <h3>How Can I Schedule a Consultation?</h3>
+                    <i class="icono fa-solid fa-circle-arrow-down"></i>
+                </div>
+                <article class="acordeon_contenido">
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem, aspernatur quod! Ipsa, corporis quasi nobis nihil laudantium commodi enim earum, soluta excepturi, velit officia doloribus! Explicabo maxime est sapiente quo?</p>
+                    <br>
+                </article>
+            </section>
+            <br>
+            <section class="acordeon_testimonios ancho">
+                <div class="acordeon_titulo">
+                    <h3>What Should I Bring to My First Meeting?</h3>
+                    <i class="icono fa-solid fa-circle-arrow-down"></i>
+                </div>
+                <article class="acordeon_contenido">
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem, aspernatur quod! Ipsa, corporis quasi nobis nihil laudantium commodi enim earum, soluta excepturi, velit officia doloribus! Explicabo maxime est sapiente quo?</p>
+                    <br>
+                </article>
+            </section>
+            <br>
+            <section class="acordeon_testimonios ancho">
+                <div class="acordeon_titulo">
+                    <h3>How Are Legal Fees Determined?</h3>
+                    <i class="icono fa-solid fa-circle-arrow-down"></i>
+                </div>
+                <article class="acordeon_contenido">
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem, aspernatur quod! Ipsa, corporis quasi nobis nihil laudantium commodi enim earum, soluta excepturi, velit officia doloribus! Explicabo maxime est sapiente quo?</p>
+                    <br>
+                </article>
+            </section>
+        </section>
+
+<section class="fondomodal" id="modal">
+    <div class="contenidomodal">
+    <div class="alineacion_cerrar">
+        <i id="cerrar_modal" class="cerrarmodal fas fa-times-circle"></i>
+    </div>
+    <br><br>
+    <div class="titulo_modal">
+        <div>
+            <p class="subtitulo_cita">BOOKING</p>
+            <h2>REQUEST AN APPOINTMENT</h2>
+        </div>
+        <figure>
+            <img src="imagenes/logo.png" alt="logo para el modal">
+        </figure>
+    </div>
+<br><br>
+        <form class="formulario_cita">
+            <input type="text" placeholder="Name">
+            <input type="text" placeholder="Last Name">
+            <input type="tel" placeholder="Phone">
+            <input type="email" placeholder="Email">
+
+            <button type="submit">MAKE APPOINTMENT</button>
+        </form>
+    </div>
+</section>
+
+<br><br>
+    <footer class="pie_pagina" id="contacto">
+        <section class="contenedor_contacto ancho">
+            <article class="datos_contacto">
+                <h2>CONTACTS</h2>
+                <p>2900 Lancer Rd, Port Huron, MI 48060</p>
+                <p>+1 (800) 478-42-51</p>
+                <p>+1 (800) 473-82-32</p>
+                <p>info@companyname.com</p>
+                <hr>
+                <h2>Schedules</h2>
+                <p>Monday - Friday <span> 8AM - 6PM</span></p>
+                <p>Saturday <span> 9AM - 5PM</span></p>
+                <p>Sunday <span> 9AM - 4PM</span></p>
+            </article>
+        </section>
+        <a class="boton_arriba" href="#inicio"><i class="fa-solid fa-circle-arrow-up"></i></a>
+        <hr>
+        <p class="derechos">Copyright &copy; All rights reserved.</p>
+    </footer>
+
+
+    <script>
+        $(function() {
+            $(".rslides").responsiveSlides();
+        });
+    </script>
+    <script>
+        $(".acordeon_titulo").click(function() {
+            var t = $(this);
+            var tp = t.next();
+            tp.slideToggle();
+        });
+    </script>
+    <script>
+        $("#iconomenu").click(function () {
+        $("#cajamenu").slideToggle();
+        });
+    </script>
+    <script>
+        new WOW().init();
+    </script>
+    <script>
+    Fancybox.bind('[data-fancybox="gallery"]', {});
+    </script>
+    <script>
+
+    $("#boton_modal").click(function () {
+      $("#modal").addClass("mostrar");
+    })
+
+    $("#cerrar_modal").click(function () {
+      $("#modal").removeClass("mostrar");
+    })
+
+    // por tiempo 5 segundos
+    function tiempo() {
+      $("#modal").addClass("mostrar");
+    }
+    setTimeout(tiempo, 5000);
+
+
+    // click por fuera
+    window.onclick = function (event) {
+      if (event.target == modal) {
+        $("#modal").removeClass("mostrar");
+      }
+    };
+
+    // click tecla ESC
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        $("#modal").removeClass("mostrar");
+      }
+    });
+
+    // scroll mas de 600px
+    // function onScroll() {
+    //   const scrollTop = window.scrollY;
+
+    //   if (scrollTop > 600) {
+    //     $("#modal").addClass("mostrar");
+    //   }
+    // }
+    window.addEventListener('scroll', onScroll);
+  </script>
+    <script src="carrousel.js"></script>
+</body>
+</html>

@@ -1,0 +1,534 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --color_primario:#16242f;
+    --color_secundario:#fff;
+    --color_texto:#857343;
+    --tipografia-principal: 'Oswald', sans-serif;
+    --tipografia-secundaria: 'Roboto', sans-serif;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: var(--tipografia-secundaria);
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color_primario);
+}
+.ancho {
+    max-width: 1200px;
+    margin: 0 auto;
+    /* border: 3px red solid; */
+
+}
+.margen {
+    padding: 20px;
+}
+.centrar {
+    text-align: center;
+}
+
+h1 {
+    font-family: var(--tipografia-principal);
+}
+
+h2 {
+    font-family: var(--tipografia-principal);
+}
+
+h3 {
+    font-family: var(--tipografia-principal);
+}
+
+.encabezado {
+    background-color: var(--color_primario);
+    color: var(--color_secundario);
+}
+.contenedor_menu{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.diapositiva_principal{
+    position: relative;
+}
+.contenedor_estadisticas {
+    background-color: var(--color_primario);
+    color: var(--color_secundario);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 20px;
+}
+.estadistica {
+    text-align: center;
+    border-right: 1px solid var(--color_texto);
+    font-size: 22px;
+    line-height: 44px;
+}
+
+.estadistica:last-child {
+    border-right: none;
+}
+
+.seccion_servicios {
+    background-color: var(--color_primario);
+    color: var(--color_secundario);
+}
+
+.pie_pagina {
+    position: relative;
+    background-color: var(--color_primario);
+    color: var(--color_secundario);
+    padding-top: 30px;
+}
+.contenedor_contacto {
+    padding: 20px;
+}
+
+.datos_contacto h2 {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.datos_contacto p {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+    gap: 20px;
+}
+
+.datos_contacto hr {
+    margin: 15px 0;
+    border: 1px solid var(--color_texto);
+}
+
+.derechos {
+    text-align: center;
+    padding: 15px;
+}
+.encabezado a {
+    color: var(--color_secundario);
+}
+
+.boton_modal {
+    background-color: var(--color_texto);
+    color: var(--color_primario);
+}
+
+.encabezado a.boton_modal {
+    color: var(--color_primario);
+}
+
+.seccion_nosotros {
+    background-color: var(--color_secundario);
+    color: var(--color_primario);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.seccion_nosotros video,
+.contenido_nosotros {
+    width: 48%;
+}
+
+.seccion_equipo {
+    background-color: var(--color_secundario);
+    color: var(--color_primario);
+}
+
+.seccion_testimonios {
+    background-color: var(--color_secundario);
+    color: var(--color_primario);
+}
+
+.titulo_seccion {
+    text-align: center;
+    padding: 40px 20px;
+}
+.titulo_seccion h2 {
+    color: var(--color_primario);
+    font-size: 36px;
+}
+.titulo_seccion p {
+    color: var(--color_texto);
+    font-size: 16px;    
+    margin-bottom: 10px;
+}
+.titulo_seccion i {
+    color: var(--color_texto);
+    font-size: 30px;
+}
+.contenido_nosotros h2 {
+    color: var(--color_primario);
+    font-size: 40px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.contenido_nosotros p {
+    color: var(--color_texto);
+}
+
+.estadistica p {
+    color: var(--color_texto);
+}
+
+.acordeon_titulo {
+    background-color: var(--color_primario);
+    color: var(--color_secundario);
+    border: 1px solid #999;
+    padding: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: space-between;
+}
+.acordeon_contenido{
+    display: none;
+    padding: 10px;
+    border: 1px #ccc solid;
+}
+
+.icono {
+    color: var(--color_texto);
+}
+
+.slide{
+position: relative;;
+}
+.rslides {
+    position: relative;
+    list-style: none;
+    overflow: hidden;
+    width: 100%;
+    height: 500px;        /* alto fijo: la foto ya no se hace chiquita */
+    padding: 0;
+    margin: 0;
+}
+
+.rslides li {
+    backface-visibility: hidden;
+    position: absolute;
+    display: none;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+}
+
+.rslides li:first-child {
+    position: relative;
+    display: block;
+    float: left;
+}
+
+.rslides img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        /* llena el espacio y recorta lo que sobra */
+    object-position: center;  /* recorta parejo por los lados, la foto queda centrada */
+    border: 0;
+}
+.filtro{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 20px;
+    padding: 60px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+}
+.filtro p {
+    color: var(--color_texto);
+    letter-spacing: 5px;
+}
+
+.filtro h1 {
+    font-size: 64px;
+    line-height: 1.1;
+    margin-bottom: 0;
+}
+
+.filtro .redes {
+    display: flex;
+    gap: 25px;
+}
+
+.filtro .redes a {
+    color: var(--color_texto);
+    font-size: 20px;
+}
+#iconomenu {
+    display: none;
+    color: var(--verde);
+    font-size: 32px;
+    text-decoration: none;
+}
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+nav a {
+    color: #333;
+    text-decoration: none;
+    padding: 10px 15px;
+    transition: all 0.5s;
+}
+
+.galeriafotos {
+    display: grid;
+    grid-template-columns: repeat(3, 2fr);
+    grid-template-areas:
+        "img1 img2 img3"
+        "img4 img5 img6";
+    gap: 5px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.img1 { 
+    grid-area: img1; 
+}
+.img2 { 
+    grid-area: img2; 
+}
+.img3 { 
+    grid-area: img3; 
+}
+.img4 { 
+    grid-area: img4; 
+}
+.img5 { 
+    grid-area: img5; 
+}
+.enlacefoto {
+  display: block;
+  text-decoration: none;
+}
+
+.cajafoto {
+  width: 100%;
+}
+
+.fotoimagen {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.media {
+    grid-area: media;
+}
+.contenedor_video {
+    position: relative;
+    margin: 35px 0 0 30px;
+}
+
+.marco {
+    position: absolute;
+    top: -35px;
+    left: -30px;
+    width: 100%;
+    height: 100%;
+    border: 5px solid var(--color_primario);
+}
+
+.contenedor_video video {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.gris {
+    display: block;
+    width: 100%;
+    height: 345px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: all 0.5s;
+}
+.gris:hover{
+    filter: grayscale(0%);
+}
+.titulo_modal{
+    display: flex;
+    justify-content: space-between;
+}
+
+.fondomodal {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 10;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    transition: all 0.5s;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
+.contenidomodal {
+    width: 90%;
+    max-width: 800px;
+    height: 70vh;
+    overflow: auto;
+    padding: 20px;
+    background-color: var(--color_primario);
+    color: var(--color_secundario);
+}
+.formulario_cita {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+.formulario_cita input {
+    width: 100%;
+    padding: 10px 0;
+    color: var(--color_secundario);
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid var(--color_texto);
+}
+.formulario_cita button {
+    padding: 10px;
+    background-color: var(--color_texto);
+    border: none;
+    color: var(--color_secundario);
+    font-size: 15px;
+}
+.mostrar {
+  display: flex;
+}
+.cerrarmodal {
+  cursor: pointer;
+  color: red;
+  font-size: 26px;
+  transition: all 0.5s;
+}
+.cerrarmodal:hover {
+  color: white;
+}   
+.alineacion_cerrar {
+    display: flex;
+    justify-content: flex-end;
+}
+.seccion_servicios h2 {
+    color: var(--color_secundario);
+    line-height: 43px;
+}
+.boton_arriba {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px;
+    color: var(--color_secundario);
+    background-color: var(--color_texto);
+    font-size: 24px;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+
+
+@media (max-width:430px){
+.filtro {
+    padding: 25px;
+    justify-content: center;
+}
+
+.filtro h1 {
+    font-size: 36px;
+}
+#iconomenu {
+    display: block;
+}
+nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    background-color: var(--gris_menu);
+    padding: 5px 25px 15px;
+    margin-top: 20px;
+}
+nav a {
+    display: flex;
+    font-size: 14px;
+    padding: 12px 0;
+    border-bottom: 1px #333 dotted;
+}
+.contenedor_estadisticas {
+    background-color: var(--color_primario);
+    color: var(--color_secundario);
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    padding: 50px 20px;
+}
+.estadistica {
+    text-align: center;
+    border-bottom: 1px solid var(--color_texto);
+    border-right: none;
+}
+
+.estadistica:last-child {
+    border-bottom: none;
+}
+.galeriafotos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+        "img1 img1"
+        "img2 img2"
+        "img3 img6"
+        "img5 img5"
+        "img4 img4";
+    gap: 5px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.seccion_nosotros {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 30px;
+    padding: 20px;
+}
+.contenido_nosotros{
+    width: 100%;
+}
+
+.contenedor_video {
+    width: 100%;
+    margin: 0;
+}
+.contenedor_video video {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+  .contenidomodal {
+    width: 95%;
+    padding: 10px;
+  }
+  .cerrarmodal {
+    right: 20px;
+  }
+}
