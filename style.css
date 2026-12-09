@@ -273,7 +273,7 @@ position: relative;;
 }
 #iconomenu {
     display: none;
-    color: var(--verde);
+    color: var(--color_secundario);
     font-size: 32px;
     text-decoration: none;
 }
