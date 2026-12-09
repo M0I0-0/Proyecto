@@ -465,6 +465,12 @@ nav a {
 #iconomenu {
     display: block;
 }
+.contenedor_menu{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    flex-wrap: wrap;
+}
 nav {
     display: none;
     width: 100%;
