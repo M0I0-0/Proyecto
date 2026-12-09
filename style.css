@@ -116,11 +116,10 @@ h3 {
 
 .boton_modal {
     background-color: var(--color_texto);
-    color: var(--color_primario);
 }
 
 .encabezado a.boton_modal {
-    color: var(--color_primario);
+    color: var(--color_secundario);
 }
 
 .seccion_nosotros {
@@ -166,7 +165,7 @@ h3 {
 .contenido_nosotros h2 {
     color: var(--color_primario);
     font-size: 40px;
-    line-height: 1.1;
+    line-height: 40px;
     margin-bottom: 20px;
 }
 
@@ -259,7 +258,7 @@ position: relative;;
 
 .filtro h1 {
     font-size: 64px;
-    line-height: 1.1;
+    line-height: 70px;
     margin-bottom: 0;
 }
 
@@ -323,6 +322,7 @@ nav a {
 
 .cajafoto {
   width: 100%;
+  height: 200px;
 }
 
 .fotoimagen {
@@ -446,6 +446,11 @@ nav a {
     text-decoration: none;
 }
 
+.clipped {
+  clip-path: polygon(50% 0%, 83% 12%, 100% 43%, 94% 78%, 68% 100%, 32% 100%, 6% 78%, 0% 43%, 17% 12%);
+}
+
+
 
 
 @media (max-width:430px){
@@ -531,4 +536,7 @@ nav a {
   .cerrarmodal {
     right: 20px;
   }
+.clipped {
+    clip-path: none;
+}
 }
